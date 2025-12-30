@@ -6,13 +6,13 @@ export function Hero() {
     <section className="pt-32 pb-24 px-4 bg-gradient-to-br from-teal-900 via-emerald-800 to-teal-800 text-white relative overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_50%,rgba(16,185,129,0.2),transparent_50%)]"></div>
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_80%,rgba(20,184,166,0.2),transparent_50%)]"></div>
-      <div className="absolute top-10 right-10 opacity-20 animate-pulse">
+      {/* <div className="absolute top-10 right-10 opacity-20 animate-pulse">
         <img
           src="figma:asset/eb870c87fd8d5505b0ffe04195f4fd611a91f3b7.png"
           alt=""
           className="w-80 h-80"
         />
-      </div>
+      </div> */}
       <div className="container mx-auto max-w-5xl text-center relative z-10">
         <div className="inline-block mb-6 px-6 py-2 bg-emerald-400/20 backdrop-blur-sm border border-emerald-400/30 rounded-full text-emerald-300 text-sm font-medium">
           🚀 Transform Your Digital Presence
