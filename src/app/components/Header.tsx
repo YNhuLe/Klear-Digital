@@ -9,7 +9,7 @@ export function Header() {
         <div className="flex items-center justify-between">
           <div className="flex items-center">
             <img
-              src="../public/images/klear.png"
+              src="/images/klear.png"
               alt="Klear Digital"
               className="h-20 w-20"
             />
