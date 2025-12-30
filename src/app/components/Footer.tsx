@@ -17,7 +17,7 @@ export function Footer() {
         <div className="grid md:grid-cols-4 gap-12 mb-12">
           <div className="relative">
             <img 
-              src="../public/images/footer-klear.png" 
+              src="/public/images/footer-klear.png" 
               alt="Klear Digital" 
                     className="h-40  absolute -top-25"
             />
