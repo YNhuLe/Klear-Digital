@@ -3,7 +3,7 @@ import { Facebook, Twitter, Instagram, Linkedin, Youtube, Mail } from "lucide-re
 export function Footer() {
   const services = ["SEO Optimization", "Website Analytics", "Digital Advertising", "Email Marketing"];
   const company = ["About Us", "Case Studies", "Careers", "Contact"];
-
+const date = new Date().getFullYear();
   return (
     <footer className="bg-gradient-to-br from-teal-900 via-emerald-900 to-teal-900 text-white py-16 px-4 relative overflow-hidden">
       <div className="absolute top-10 left-10">
@@ -15,13 +15,14 @@ export function Footer() {
       </div>
       <div className="container mx-auto relative z-10">
         <div className="grid md:grid-cols-4 gap-12 mb-12">
-          <div className="relative">
+          <div className="">
             <img 
-              src="/images/footer-klear.png" 
+            loading="lazy"
+              src="/images/klear-footer.png" 
               alt="Klear Digital" 
-                    className="h-40  absolute -top-25"
+                    className="h-30  "
             />
-            <p className="text-teal-200 leading-relaxed absolute top-20">
+            <p className="text-teal-200 leading-relaxed ">
               Digital marketing that delivers real results.
             </p>
           </div>
@@ -69,7 +70,7 @@ export function Footer() {
         </div>
 
         <div className="border-t border-teal-800/50 pt-8 text-center text-teal-300">
-          <p>© 2024 Klear Digital. All rights reserved.</p>
+          <p>© {date} Klear Digital. All rights reserved.</p>
         </div>
       </div>
     </footer>
