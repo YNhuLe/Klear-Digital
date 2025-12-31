@@ -3,19 +3,19 @@ import { Button } from "./ui/button";
 import { Input } from "./ui/input";
 import { Textarea } from "./ui/textarea";
 import { Card } from "./ui/card";
-import { Mail, Phone, MapPin, Send } from "lucide-react";
+import {  Send } from "lucide-react";
 
 export function Contact() {
   return (
     <section id="contact" className="py-20 px-4 bg-gradient-to-br from-teal-900 via-emerald-800 to-teal-800 relative overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_40%,rgba(16,185,129,0.2),transparent_50%)]"></div>
-      <div className="absolute bottom-0 right-0 opacity-10">
+      {/* <div className="absolute bottom-0 right-0 opacity-10">
         <img 
           src="figma:asset/eb870c87fd8d5505b0ffe04195f4fd611a91f3b7.png" 
           alt="" 
           className="w-[500px] h-[500px]"
         />
-      </div>
+      </div> */}
       <div className="container mx-auto max-w-3xl relative z-10">
         <div className="text-center mb-12">
           <div className="inline-block mb-4 px-5 py-2 bg-emerald-400/20 backdrop-blur-sm border border-emerald-400/30 rounded-full text-emerald-300 text-sm font-semibold">
@@ -60,15 +60,17 @@ export function Contact() {
               id="service"
               className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-teal-600 focus:border-transparent h-12 font-medium"
             >
-              <option>SEO Optimization</option>
-              <option>Website Analytics</option>
+           
+              <option>Search Engine Optimization (SEO)</option>
               <option>Digital Advertising</option>
+              <option>Content Marketing</option>
               <option>Email Marketing</option>
-              <option>Multiple Services</option>
+              <option>Website Development and Analytics</option>
+                 <option >Multiple Services</option>
             </select>
           </div>
 
-          <div>
+          <div className="pl-2">
             <label htmlFor="message" className="block text-sm font-bold text-teal-900 mb-2">
               Message
             </label>

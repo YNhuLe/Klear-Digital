@@ -1,30 +1,36 @@
 import { Card } from "./ui/card";
-import { Search, BarChart3, Target, Mail } from "lucide-react";
+import { Search, BarChart3, Target, Mail ,LayoutDashboard} from "lucide-react";
 
 export function Services() {
   const services = [
     {
       icon: Search,
-      title: "SEO Optimization",
-      description: "Improve your search rankings and drive organic traffic with data-driven SEO strategies.",
+      title: "Search Engine Optimization (SEO)",
+      description: "Areas of focus: Keyword Research, On-page Optimization, Technical SEO Audit, Link Building, Generative Engine Optimization (GEO).",
       gradient: "from-emerald-500 to-teal-600",
     },
     {
       icon: BarChart3,
-      title: "Website Analytics",
-      description: "Gain actionable insights from your data to make informed marketing decisions.",
+      title: "Digital Advertising",
+      description: "Areas of focus: Google Search Ads, Google Display Ads, YouTube Ads, Meta Ads, LinkedIn Ads, Conversion Rate Optimization (CRO).",
       gradient: "from-teal-500 to-emerald-600",
     },
     {
       icon: Target,
-      title: "Digital Advertising",
-      description: "Reach your ideal customers with targeted ad campaigns across all platforms.",
+      title: "Content Marketing",
+      description: "Areas of focus: Content Creation through User Generated Content (UGC), Social Media Management (SMM).",
       gradient: "from-emerald-600 to-teal-700",
     },
     {
       icon: Mail,
       title: "Email Marketing",
-      description: "Build relationships and drive conversions with personalized email campaigns.",
+      description: "Areas of focus: Campaign Management, List Management, Automations, Technology Integrations, A/B Testing.",
+      gradient: "from-teal-600 to-emerald-700",
+    },
+     {
+      icon: LayoutDashboard,
+      title: "Website Development and Analytics",
+      description: "Areas of focus: Front-end, Back-end, UX and UI Design, Web Maintenance and Hosting, Tag Management, Conversion Tracking, Funnel Optimization.",
       gradient: "from-teal-600 to-emerald-700",
     },
   ];
@@ -44,14 +50,21 @@ export function Services() {
             WHAT WE DO
           </div>
           <h2 className="mb-4 text-5xl font-bold text-teal-900">Our Services</h2>
-          <p className="text-gray-600 text-lg max-w-2xl mx-auto">
-            Comprehensive digital marketing solutions tailored to your business needs
-          </p>
+          <p className="text-gray-600 text-lg max-w-6xl mx-auto">
+         We make things clear for you and your audience. We build your digital roadmap for success and design curated tactics that work best for you. 
+         
+         
+                  </p>
+                  <p className="text-gray-600 text-lg max-w-6xl mx-auto mt-2"> We offer individual or bundled-based services across Search Engine Optimization (SEO), Digital Advertising, Content Marketing, Email Marketing, and Website Development and Analytics. 
+</p>
         </div>
+{/* <div className="flex justify-center"> */}
+        {/* <div className="grid grid-cols-2 lg:grid-cols-3 gap-6 mx-auto justify-center"> */}
 
-        <div className="grid md:grid-cols-4 gap-6">
+ {/* <div className="grid grid-cols-[repeat(auto-fit,minmax(280px,1fr))] gap-6 max-w-6xl mx-auto"> */}
+ <div className="flex flex-wrap justify-center gap-6">
           {services.map((service, index) => (
-            <div key={index} className="group relative bg-white p-8 rounded-2xl border-2 border-gray-200 hover:border-transparent transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 overflow-hidden">
+            <div key={index} className="group w-xl relative bg-white p-8 rounded-2xl border-2 border-gray-200 hover:border-transparent transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 overflow-hidden">
               <div className={`absolute inset-0 bg-gradient-to-br ${service.gradient} opacity-0 group-hover:opacity-100 transition-opacity duration-300`}></div>
               <div className="relative z-10">
                 <div className={`w-16 h-16 bg-gradient-to-br ${service.gradient} rounded-xl flex items-center justify-center mb-6 shadow-lg group-hover:scale-110 transition-transform duration-300`}>
@@ -63,6 +76,7 @@ export function Services() {
             </div>
           ))}
         </div>
+        {/* </div> */}
       </div>
     </section>
   );

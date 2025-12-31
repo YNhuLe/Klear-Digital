@@ -15,13 +15,13 @@ export function Founder() {
           <div className="grid md:grid-cols-5 gap-0">
             <div className="md:col-span-2 relative h-full min-h-[500px]">
               <img
-                src="https://images.unsplash.com/photo-1629507208649-70919ca33793?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBidXNpbmVzcyUyMHBvcnRyYWl0fGVufDF8fHx8MTc2NjUxNjI2M3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral"
-                alt="Founder"
+              src="/images/founder-klear.jpeg"
+                 alt="Founder"
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-teal-900/80 via-transparent to-transparent"></div>
               <div className="absolute bottom-8 left-8 text-white">
-                <h3 className="text-3xl font-bold mb-2">Sarah Mitchell</h3>
+                <h3 className="text-3xl font-bold mb-2">Nichoson Nguyen</h3>
                 <p className="text-emerald-300 font-semibold text-lg">Founder & CEO</p>
               </div>
             </div>
@@ -32,11 +32,9 @@ export function Founder() {
                   <Quote className="h-8 w-8 text-white" />
                 </div>
                 <p className="text-gray-800 text-xl font-medium mb-6 leading-relaxed">
-                  "I founded Klear Digital with a simple mission: to help businesses cut through the noise and achieve real, measurable growth in the digital space."
-                </p>
+                  “After 10+ years in the industry and educating over 400 students in marketing, I founded Klear Digital with a simple mission: to help businesses cut through the noise and achieve a clear path to growth in the digital space.” </p>
                 <p className="text-gray-600 mb-4 leading-relaxed">
-                  With over 15 years of experience in digital marketing, I've helped hundreds of companies transform their online presence through data-driven strategies and creative innovation.
-                </p>
+               Building Klear Digital came from my passion for helping others achieve their ‘a-ha’ moments with marketing. My work to-date has supported hundreds of customers and students globally in finding their voice, showing up with purpose and turning digital channels into meaningful, measurable impact.   </p>
               </div>
 
               <div className="flex gap-3 mb-8">
@@ -57,7 +55,7 @@ export function Founder() {
                 </a>
               </div>
 
-              <div className="grid grid-cols-3 gap-6">
+              {/* <div className="grid grid-cols-3 gap-6">
                 <div className="text-center p-4 bg-white rounded-xl border-2 border-emerald-100">
                   <div className="font-bold text-3xl bg-gradient-to-r from-emerald-600 to-teal-700 bg-clip-text text-transparent">15+</div>
                   <div className="text-xs text-gray-600 font-semibold mt-1">Years</div>
@@ -70,7 +68,7 @@ export function Founder() {
                   <div className="font-bold text-3xl bg-gradient-to-r from-emerald-700 to-teal-800 bg-clip-text text-transparent">$50M+</div>
                   <div className="text-xs text-gray-600 font-semibold mt-1">Revenue</div>
                 </div>
-              </div>
+              </div> */}
             </div>
           </div>
         </div>

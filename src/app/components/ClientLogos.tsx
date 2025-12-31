@@ -1,18 +1,58 @@
+
+import Slider from "react-slick";
+
 export function ClientLogos() {
-  const clients = [
-    { name: "TechFlow", tagline: "Cloud Solutions" },
-    { name: "GreenLeaf", tagline: "Sustainable Living" },
-    { name: "UrbanStyle", tagline: "Fashion Retail" },
-    { name: "HealthHub", tagline: "Wellness Platform" },
-    { name: "FinanceFirst", tagline: "Banking Services" },
-    { name: "EduCore", tagline: "E-Learning" },
-    { name: "FoodieBox", tagline: "Meal Delivery" },
-    { name: "TravelPro", tagline: "Travel Agency" },
-    { name: "FitLife", tagline: "Fitness Studio" },
-    { name: "PropTech", tagline: "Real Estate" },
-    { name: "AutoDrive", tagline: "Car Dealership" },
-    { name: "PetCare", tagline: "Veterinary Services" },
-  ];
+
+
+const logos=[
+"/logos/autism.png",
+"/logos/bello.png",
+"/logos/happy_planet.png",
+"/logos/promoga.png",
+"/logos/purpose_cpa.png",
+"/logos/cropped.jpg",
+"/logos/escape_room.jpg",
+"/logos/korean_centre.png",
+"/logos/nutra.jpg",
+"/logos/Tandem_logo.png",
+"/logos/Tiny-Planet-Digital.png",
+"/logos/tripvia.png",
+"/logos/cue.png",
+]
+
+  const settings = {
+    dots: true,
+    infinite: true,
+    speed: 500,
+    slidesToShow: 4,
+    slidesToScroll: 1,
+    autoplay: true,
+    autoplaySpeed: 3000,
+    pauseOnHover: true,
+    responsive: [
+      {
+        breakpoint: 1024,
+        settings: {
+          slidesToShow: 3,
+          slidesToScroll: 1,
+        }
+      },
+      {
+        breakpoint: 768,
+        settings: {
+          slidesToShow: 2,
+          slidesToScroll: 1,
+        }
+      },
+      {
+        breakpoint: 480,
+        settings: {
+          slidesToShow: 1,
+          slidesToScroll: 1,
+        }
+      }
+    ]
+  };
 
   return (
     <section className="py-20 px-4 bg-gradient-to-b from-gray-50 to-white relative overflow-hidden">
@@ -34,25 +74,68 @@ export function ClientLogos() {
           </p>
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
-          {clients.map((client, index) => (
-            <div
-              key={index}
-              className="group bg-white border-2 border-gray-200 rounded-2xl p-8 text-center hover:border-transparent hover:shadow-2xl transition-all hover:-translate-y-1 relative overflow-hidden"
-            >
-              <div className="absolute inset-0 bg-gradient-to-br from-emerald-500 to-teal-600 opacity-0 group-hover:opacity-100 transition-opacity"></div>
-              <div className="relative z-10">
-                <div className="font-bold text-lg text-teal-900 mb-1 group-hover:text-white transition-colors">
-                  {client.name}
-                </div>
-                <div className="text-xs text-gray-500 group-hover:text-white/80 transition-colors">
-                  {client.tagline}
+        <div className="max-w-6xl mx-auto client-logo-carousel">
+          <Slider {...settings}>
+            {logos.map((logo, index) => (
+              <div key={index} className="px-3">
+                <div className="bg-white border-2 border-gray-200 rounded-2xl p-6 hover:border-transparent hover:shadow-2xl transition-all hover:-translate-y-1 relative overflow-hidden group h-32 flex items-center justify-center">
+                  <div className="absolute inset-0 bg-gradient-to-br from-emerald-500 to-teal-600 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                  <img 
+                    src={logo} 
+                    alt={`Client ${index + 1}`}
+                    className="relative z-10 max-h-20 max-w-full object-contain grayscale group-hover:grayscale-0 transition-all"
+                  />
                 </div>
               </div>
-            </div>
-          ))}
+            ))}
+          </Slider>
         </div>
       </div>
+
+      <style>{`
+        .client-logo-carousel .slick-dots {
+          bottom: -40px;
+        }
+        
+        .client-logo-carousel .slick-dots li button:before {
+          font-size: 12px;
+          color: #14b8a6;
+        }
+        
+        .client-logo-carousel .slick-dots li.slick-active button:before {
+          color: #0d9488;
+        }
+        
+        .client-logo-carousel .slick-prev,
+        .client-logo-carousel .slick-next {
+          width: 40px;
+          height: 40px;
+          z-index: 10;
+        }
+        
+        .client-logo-carousel .slick-prev {
+          left: -50px;
+        }
+        
+        .client-logo-carousel .slick-next {
+          right: -50px;
+        }
+        
+        .client-logo-carousel .slick-prev:before,
+        .client-logo-carousel .slick-next:before {
+          font-size: 40px;
+          color: #0d9488;
+        }
+        
+        @media (max-width: 1280px) {
+          .client-logo-carousel .slick-prev {
+            left: 0;
+          }
+          .client-logo-carousel .slick-next {
+            right: 0;
+          }
+        }
+      `}</style>
     </section>
   );
 }

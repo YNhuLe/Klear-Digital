@@ -1,8 +1,8 @@
 import { Facebook, Twitter, Instagram, Linkedin, Youtube, Mail } from "lucide-react";
 
 export function Footer() {
-  const services = ["SEO Optimization", "Website Analytics", "Digital Advertising", "Email Marketing"];
-  const company = ["About Us", "Case Studies", "Careers", "Contact"];
+  const services = ["Search Engine Optimization (SEO)","Digital Advertising", "Content Marketing", "Email Marketing","Website Development and Analytics"];
+  const company = ["About Us",  "Contact"];
 const date = new Date().getFullYear();
   return (
     <footer className="bg-gradient-to-br from-teal-900 via-emerald-900 to-teal-900 text-white py-16 px-4 relative overflow-hidden">
@@ -20,10 +20,10 @@ const date = new Date().getFullYear();
             loading="lazy"
               src="/images/klear-footer.png" 
               alt="Klear Digital" 
-                    className="h-30  "
+                    className="h-20"
             />
-            <p className="text-teal-200 leading-relaxed ">
-              Digital marketing that delivers real results.
+            <p className="text-teal-200 leading-relaxed mt-6">
+              Growth Marketing That Works For Startups.
             </p>
           </div>
 
@@ -56,13 +56,13 @@ const date = new Date().getFullYear();
           <div>
             <h4 className="font-bold text-lg mb-6">Connect</h4>
             <div className="flex gap-3">
-              <a href="#" className="w-12 h-12 bg-white/10 backdrop-blur-sm rounded-xl flex items-center justify-center hover:bg-emerald-500 transition-all hover:scale-110">
+              <a href="https://www.linkedin.com/in/nichosonnguyen/" className="w-12 h-12 bg-white/10 backdrop-blur-sm rounded-xl flex items-center justify-center hover:bg-emerald-500 transition-all hover:scale-110">
                 <Linkedin className="h-6 w-6" />
               </a>
-              <a href="#" className="w-12 h-12 bg-white/10 backdrop-blur-sm rounded-xl flex items-center justify-center hover:bg-emerald-500 transition-all hover:scale-110">
+              {/* <a href="#" className="w-12 h-12 bg-white/10 backdrop-blur-sm rounded-xl flex items-center justify-center hover:bg-emerald-500 transition-all hover:scale-110">
                 <Twitter className="h-6 w-6" />
-              </a>
-              <a href="#" className="w-12 h-12 bg-white/10 backdrop-blur-sm rounded-xl flex items-center justify-center hover:bg-emerald-500 transition-all hover:scale-110">
+              </a> */}
+              <a href="mailto:nichosonnguyen@gmail.com" className="w-12 h-12 bg-white/10 backdrop-blur-sm rounded-xl flex items-center justify-center hover:bg-emerald-500 transition-all hover:scale-110">
                 <Mail className="h-6 w-6" />
               </a>
             </div>
