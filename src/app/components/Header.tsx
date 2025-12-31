@@ -70,13 +70,13 @@ export function Header() {
             >
               Services
             </a>
-            <a
+            {/* <a
               href="#portfolio"
               className="block px-4 py-3 text-gray-700 hover:bg-gradient-to-r hover:from-emerald-50 hover:to-teal-50 hover:text-teal-700 rounded-lg transition-all font-semibold"
               onClick={() => setIsMobileMenuOpen(false)}
             >
               Portfolio
-            </a>
+            </a> */}
             <a
               href="#about"
               className="block px-4 py-3 text-gray-700 hover:bg-gradient-to-r hover:from-emerald-50 hover:to-teal-50 hover:text-teal-700 rounded-lg transition-all font-semibold"
