@@ -62,7 +62,7 @@ const date = new Date().getFullYear();
               {/* <a href="#" className="w-12 h-12 bg-white/10 backdrop-blur-sm rounded-xl flex items-center justify-center hover:bg-emerald-500 transition-all hover:scale-110">
                 <Twitter className="h-6 w-6" />
               </a> */}
-              <a href="mailto:nichosonnguyen@gmail.com" className="w-12 h-12 bg-white/10 backdrop-blur-sm rounded-xl flex items-center justify-center hover:bg-emerald-500 transition-all hover:scale-110">
+              <a href="mailto:nic@kleardigital.co" className="w-12 h-12 bg-white/10 backdrop-blur-sm rounded-xl flex items-center justify-center hover:bg-emerald-500 transition-all hover:scale-110">
                 <Mail className="h-6 w-6" />
               </a>
             </div>
