@@ -6,6 +6,8 @@ import {useForm} from "react-hook-form";
 import {zodResolver} from "@hookform/resolvers/zod";
 import type { ContactFormData } from "../../schemas/contactSchema";
 import contactSchema from "../../schemas/contactSchema";
+import axios from "axios";
+
 function ContactForm(){
 
 const { register, handleSubmit, formState: { errors , isSubmitting}, reset } = useForm<ContactFormData>({
@@ -14,11 +16,27 @@ const { register, handleSubmit, formState: { errors , isSubmitting}, reset } = u
   }
 });
 
+const onSubmit = async (data: ContactFormData) => {
+  try {
+    const res = await axios.post("/api/contact", data
+    );
+    
+    if (res.status === 200) {
+      alert("Email sent successfully!");
+      reset();
+    }
 
-const onSubmit = async( data: ContactFormData) =>{
-    console.log(data);
-    reset();
-}
+  } catch (err:any) {
+    console.error(err);
+    alert("Error sending email");
+    if (err.response) {
+      alert("Error sending email: " + (err.response.data.error || err.response.data.message));
+    } else {
+      alert("Error sending email: " + err.message);
+    }
+  }
+};
+
     return(
         <>
            <form 
