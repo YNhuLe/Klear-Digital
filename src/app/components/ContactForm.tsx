@@ -7,7 +7,7 @@ import {zodResolver} from "@hookform/resolvers/zod";
 import type { ContactFormData } from "../../schemas/contactSchema";
 import contactSchema from "../../schemas/contactSchema";
 import axios from "axios";
-
+import {toast} from "sonner";
 function ContactForm(){
 
 const { register, handleSubmit, formState: { errors , isSubmitting}, reset } = useForm<ContactFormData>({
@@ -17,22 +17,30 @@ const { register, handleSubmit, formState: { errors , isSubmitting}, reset } = u
 });
 
 const onSubmit = async (data: ContactFormData) => {
+
+  const loadingToast = toast.loading("Sending message...");
   try {
-    const res = await axios.post("/api/contact", data
+ await axios.post("/api/contact", data
     );
     
-    if (res.status === 200) {
-      alert("Email sent successfully!");
+
+      // alert("Email sent successfully!");
+      toast.success("Email sent successfully.", {
+        id: loadingToast
+      });
       reset();
-    }
+ 
 
   } catch (err:any) {
     console.error(err);
-    alert("Error sending email");
+    // alert("Error sending email");
+    toast.error("Failed to send email. Please try again.", {
+      id: loadingToast
+    })
     if (err.response) {
-      alert("Error sending email: " + (err.response.data.error || err.response.data.message));
+      console.log("Error sending email: " + (err.response.data.error || err.response.data.message));
     } else {
-      alert("Error sending email: " + err.message);
+      console.log("Error sending email: " + err.message);
     }
   }
 };
