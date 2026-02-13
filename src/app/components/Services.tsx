@@ -1,6 +1,6 @@
 import { Card } from "./ui/card";
-import { Search, BarChart3, Target, Mail ,LayoutDashboard} from "lucide-react";
-
+import { Search, BarChart3, Target, Mail, LayoutDashboard } from "lucide-react";
+import { ArrowRight } from "lucide-react"
 export function Services() {
   const services = [
     {
@@ -27,7 +27,7 @@ export function Services() {
       description: "Areas of focus: Campaign Management, List Management, Automations, Technology Integrations, A/B Testing.",
       gradient: "from-teal-600 to-emerald-700",
     },
-     {
+    {
       icon: LayoutDashboard,
       title: "Website Development and Analytics",
       description: "Areas of focus: Front-end, Back-end, UX and UI Design, Web Maintenance and Hosting, Tag Management, Conversion Tracking, Funnel Optimization.",
@@ -38,9 +38,9 @@ export function Services() {
   return (
     <section id="services" className="py-20 px-4 bg-gradient-to-b from-white to-gray-50 relative">
       <div className="absolute bottom-0 left-0 opacity-5">
-        <img 
-          src="figma:asset/eb870c87fd8d5505b0ffe04195f4fd611a91f3b7.png" 
-          alt="" 
+        <img
+          src="figma:asset/eb870c87fd8d5505b0ffe04195f4fd611a91f3b7.png"
+          alt=""
           className="w-48 h-48"
         />
       </div>
@@ -51,18 +51,15 @@ export function Services() {
           </div>
           <h2 className="mb-4 text-5xl font-bold text-teal-900">Our Services</h2>
           <p className="text-gray-600 text-lg max-w-6xl mx-auto">
-         We make things clear for you and your audience. We build your digital roadmap for success and design curated tactics that work best for you. 
-         
-         
-                  </p>
-                  <p className="text-gray-600 text-lg max-w-6xl mx-auto mt-2"> We offer individual or bundled-based services across Search Engine Optimization (SEO), Digital Advertising, Content Marketing, Email Marketing, and Website Development and Analytics. 
-</p>
-        </div>
-{/* <div className="flex justify-center"> */}
-        {/* <div className="grid grid-cols-2 lg:grid-cols-3 gap-6 mx-auto justify-center"> */}
+            We make things clear for you and your audience. We build your digital roadmap for success and design curated tactics that work best for you.
 
- {/* <div className="grid grid-cols-[repeat(auto-fit,minmax(280px,1fr))] gap-6 max-w-6xl mx-auto"> */}
- <div className="flex flex-wrap justify-center gap-6">
+
+          </p>
+          <p className="text-gray-600 text-lg max-w-6xl mx-auto mt-2"> We offer individual or bundled-based services across Search Engine Optimization (SEO), Digital Advertising, Content Marketing, Email Marketing, and Website Development and Analytics.
+          </p>
+        </div>
+
+        <div className="flex flex-wrap justify-center gap-6">
           {services.map((service, index) => (
             <div key={index} className="group w-xl relative bg-white p-8 rounded-2xl border-2 border-gray-200 hover:border-transparent transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 overflow-hidden">
               <div className={`absolute inset-0 bg-gradient-to-br ${service.gradient} opacity-0 group-hover:opacity-100 transition-opacity duration-300`}></div>
@@ -72,6 +69,10 @@ export function Services() {
                 </div>
                 <h3 className="mb-3 text-xl font-bold text-teal-900 group-hover:text-white transition-colors">{service.title}</h3>
                 <p className="text-gray-600 text-sm leading-relaxed group-hover:text-white/90 transition-colors">{service.description}</p>
+              </div>
+              <div className="flex items-center gap-2 text-teal-600 font-semibold text-sm group-hover:gap-3 transition-all group-hover:text-teal-600 mt-4">
+                <p className=" group-hover:text-teal-800 transition-colors">Learn More</p>
+                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
               </div>
             </div>
           ))}

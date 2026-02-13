@@ -74,5 +74,5 @@ const date = new Date().getFullYear();
         </div>
       </div>
     </footer>
-  );
+  )
 }

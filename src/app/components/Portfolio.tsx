@@ -39,8 +39,8 @@ export function Portfolio() {
       title: "E-commerce SEO Success",
       category: "SEO Optimization",
       result: "300% increase in organic traffic",
-      image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&auto=format&fit=crop",
-      gradient: "from-emerald-500 to-teal-600",
+      image:"../public/images/ChatApp.jpeg",
+       gradient: "from-emerald-500 to-teal-600",
     },
     {
       title: "Analytics Dashboard Implementation",
