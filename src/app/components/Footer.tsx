@@ -56,9 +56,9 @@ const date = new Date().getFullYear();
           <div>
             <h4 className="font-bold text-lg mb-6">Connect</h4>
             <div className="flex gap-3">
-              <a href="https://www.linkedin.com/in/nichosonnguyen/" className="w-12 h-12 bg-white/10 backdrop-blur-sm rounded-xl flex items-center justify-center hover:bg-emerald-500 transition-all hover:scale-110">
+              {/* <a href="https://www.linkedin.com/in/nichosonnguyen/" className="w-12 h-12 bg-white/10 backdrop-blur-sm rounded-xl flex items-center justify-center hover:bg-emerald-500 transition-all hover:scale-110">
                 <Linkedin className="h-6 w-6" />
-              </a>
+              </a> */}
               {/* <a href="#" className="w-12 h-12 bg-white/10 backdrop-blur-sm rounded-xl flex items-center justify-center hover:bg-emerald-500 transition-all hover:scale-110">
                 <Twitter className="h-6 w-6" />
               </a> */}
