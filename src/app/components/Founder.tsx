@@ -14,11 +14,11 @@ export function Founder() {
         <div className="bg-white rounded-3xl overflow-hidden shadow-2xl border-2 border-gray-100">
           <div className="grid md:grid-cols-5 gap-0">
             <div className="md:col-span-2 relative h-full min-h-[500px]">
-              <img
+              {/* <img
               src="/images/founder-klear.jpeg"
                  alt="Founder"
                 className="w-full h-full object-cover"
-              />
+              /> */}
               <div className="absolute inset-0 bg-gradient-to-t from-teal-900/80 via-transparent to-transparent"></div>
               <div className="absolute bottom-8 left-8 text-white">
                 <h3 className="text-3xl font-bold mb-2">Nichoson Nguyen</h3>
@@ -38,14 +38,14 @@ export function Founder() {
               </div>
 
               <div className="flex gap-3 mb-8">
-                <a 
+                {/* <a 
                   href="#" 
                   className="w-12 h-12 bg-gradient-to-br from-emerald-500 to-teal-600 rounded-xl flex items-center justify-center text-white hover:shadow-lg hover:scale-110 transition-all"
                 >
                   <a href="https://www.linkedin.com/in/nichosonnguyen/" target="_blank" rel="noopener noreferrer">
                   <Linkedin className="h-6 w-6"  />
                   </a>
-                </a>
+                </a> */}
                 <a 
                   href="#" 
                   className="w-12 h-12 bg-gradient-to-br from-teal-500 to-emerald-600 rounded-xl flex items-center justify-center text-white hover:shadow-lg hover:scale-110 transition-all"
