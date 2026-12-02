@@ -10,23 +10,11 @@ function AboutPage() {
     return (
 
         <>
-                <Header />
-      
-
-
-
             <About />
-            <Founder />
-
-
-        
-      <Header />
-      
-
-   
-
-      <Contact />
-      <Footer />
+            {/* <Founder /> */}
+            <Header />
+            <Contact />
+            <Footer />
         </>
     )
 }
